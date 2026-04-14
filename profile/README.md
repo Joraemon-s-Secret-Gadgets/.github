@@ -18,7 +18,7 @@
         </tr>
         <tr>
           <td align="center" height="44">
-            <a href="https://github.com/JiyounKim-EllyKim">@JiyounKim</a>
+            <a href="https://github.com/JiyounKim-EllyKim">@</a>
           </td>
         </tr>
       </table>
@@ -37,7 +37,7 @@
         </tr>
         <tr>
           <td align="center" height="44">
-            <a href="https://github.com/ParkMinseon22">@ParkMinseon22</a>
+            <a href="https://github.com/ParkMinseon22">@</a>
           </td>
         </tr>
       </table>
@@ -56,7 +56,7 @@
         </tr>
         <tr>
           <td align="center" height="44">
-            <a href="https://github.com/parksoyun9084-cloud">@parksoyun</a>
+            <a href="https://github.com/parksoyun9084-cloud">@</a>
           </td>
         </tr>
       </table>
@@ -76,7 +76,7 @@
         </tr>
         <tr>
           <td align="center" height="44">
-            <a href="https://github.com/jjhhyy0926">@jjhhyy0926</a>
+            <a href="https://github.com/jjhhyy0926">@</a>
           </td>
         </tr>
       </table>
@@ -95,7 +95,7 @@
         </tr>
         <tr>
           <td align="center" height="44">
-            <a href="https://github.com/leere2424">@leere2424</a>
+            <a href="https://github.com/leere2424">@</a>
           </td>
         </tr>
       </table>
@@ -113,7 +113,7 @@
         </tr>
         <tr>
           <td align="center" height="44">
-            <a href="https://github.com/sooa02">@sooa02</a>
+            <a href="https://github.com/sooa02">@</a>
           </td>
         </tr>
       </table>
