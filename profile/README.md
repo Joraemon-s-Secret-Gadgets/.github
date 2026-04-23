@@ -2,7 +2,6 @@
 ---
 
 ## 🎒 Team: 조라에몽의 만능 도구들 
-## 👥 Team
 <table>
   <tr>
     <td align="center">
