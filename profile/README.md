@@ -34,6 +34,11 @@
       <b>홍완기</b><br />
       <a href="https://github.com/dhksrlghd">@dhksrlghd</a>
     </td>
+        <td align="center">
+      <img src="https://github.com/eaent.png" width="110px;" /><br />
+      <b>전승권</b><br />
+      <a href="https://github.com/eaent">@eaent</a>
+    </td>
   </tr>
 </table>
 
@@ -54,3 +59,44 @@
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+
+---
+
+### 📌 Ground Rule
+
+## 우리는 이렇게 소통합니다
+
+- 데일리 스크럽 - 일 2회 매일 아침, 하브루타 시간마다 진행상황 보고하기
+- 진행상황 PM에게 바로바로 공유하기
+- 의견을 제시할 때는 근거를 포함하기
+- 팀원의 의견에 반대할 때는 대안을 제시하기
+- 디스코드 공지 확인하면 공감 누르기
+- 말 하기 전에 한 번 더 생각하고 예의 지키기
+- 의견 충돌이 있을 때는 다수결로 결정하기
+- 서로의 역할 존중하고 배려하기
+- 도움이 필요할 때 언제나 요청하고, 도움을 줄 수 있을 때 망설이지 말기
+- 갈등 발생 시 회피하지 않고 대화로 풀기
+
+
+---
+
+## 우리는 이것을 꼭 지킵니다
+
+- 계획에 변동이 생길 시 미리 공유하기
+- 출석 관련 사항은 하루 전까지 팀원들과 공유하기
+- 마감 기한 무조건 준수하기
+- 업데이트 상황 바로 공유하기
+- 회의 시작 전 질문과 필요한 점 준비해오기
+- 회의 끝나고 난 뒤에 회의록 올라오면 확인하기
+
+---
+
+## 우리는 이렇게 개발합니다
+
+- git commit convention 양식 지키기
+- Issue 및 pr template 양식 지키기
+- 트러블슈팅 작성하기
+- 개발 전에 Issue 작성하기
+- 개발 시 모듈화 방식으로 개발하기
+- 개발 전 README 한 번 정독하기
+- 개발 전에 Jira 반영하기
