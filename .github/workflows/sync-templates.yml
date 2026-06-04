@@ -1,0 +1,47 @@
+name: Sync .github templates to all repos
+
+on:
+  push:
+    branches: [main]
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout .github repo
+        uses: actions/checkout@v4
+        with:
+          path: source
+
+      - name: Sync templates to each repo
+        env:
+          GH_TOKEN: ${{ secrets.ORG_GITHUB_TOKEN }}
+          ORG: Joraemon-s-Secret-Gadgets
+        run: |
+          REPOS=("Lovv" "Lovv_web" "Lovv_scraping")
+
+          for REPO in "${REPOS[@]}"; do
+            echo "▶ Syncing to $REPO..."
+
+            # 대상 레포 클론
+            git clone https://x-access-token:$GH_TOKEN@github.com/$ORG/$REPO.git target
+
+            # 기존 .github 내용 삭제 후 덮어쓰기
+            rm -rf target/.github/ISSUE_TEMPLATE
+            rm -f target/.github/PULL_REQUEST_TEMPLATE.md
+
+            cp -r source/ISSUE_TEMPLATE target/.github/ 2>/dev/null || true
+            cp source/PULL_REQUEST_TEMPLATE.md target/.github/ 2>/dev/null || true
+
+            # 커밋 & 푸시
+            cd target
+            git config user.name "github-actions[bot]"
+            git config user.email "github-actions[bot]@users.noreply.github.com"
+            git add .github/
+            git diff --cached --quiet || git commit -m "chore: sync .github templates from org .github repo"
+            git push
+            cd ..
+            rm -rf target
+
+            echo "✅ Done: $REPO"
+          done
